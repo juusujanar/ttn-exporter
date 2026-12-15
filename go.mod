@@ -2,7 +2,7 @@ module github.com/juusujanar/ttn-exporter
 
 go 1.26.0
 
-toolchain go1.26.6
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
